@@ -1,4 +1,4 @@
-Configuring the Flask backend for ClimateNet
+🐍 Configuring the Flask backend for ClimateNet
 
 # 📦 Prerequisites
 
