@@ -1,8 +1,8 @@
 # 🌦️ ClimateNet Wiki
 
 ## 📚 Table of Contents
-1. Home
-1. Python (Flask) Setup
+1. [Home](https://github.com/DaveGaspar/EC2-Python-WebApp/wiki)
+1. [Python (Flask) Setup](https://github.com/DaveGaspar/EC2-Python-WebApp/wiki/Python-(Flask)-Setup)
 1. Gunicorn Configuration
 1. Nginx Setup
 1. Systemd Service
